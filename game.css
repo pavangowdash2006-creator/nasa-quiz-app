@@ -1,0 +1,69 @@
+.choice-container {
+    display: flex;
+    margin-bottom: 0.5rem;
+    width: 100%;
+    font-size: 1.8rem;
+    border: 0.1rem solid rgb(86,165,235,0.5);
+    background-color: whitesmoke;
+}
+
+.choice-container:hover {
+    cursor: pointer;
+    box-shadow: 0 0.4rem 1.4rem 0 rgba(86, 185, 235, 0.5);
+    transform: translateY(-0.1rem);
+    transition: transform 150ms;
+}
+
+.choice-prefix {
+    background-color: #56a5eb;
+    color: white;
+    padding: 1.5rem 2rem;
+}
+
+.choice-text {
+    padding: 1.5rem 2rem;
+    width: 100%;
+}
+
+.correct {
+    border: 0.2rem solid #4CAF50;
+    background-color: #d4edda;
+    color: #155724;
+    font-weight: bold;
+}   
+
+.incorrect {
+    border: 0.2rem solid #f44336;
+    background-color: #f8d7da;
+    color: #721c24;
+    font-weight: bold;
+}   
+
+/*HUD*/
+
+#hud {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hud-prefix {
+    font-size: 2rem;
+    text-align: center;
+}
+
+.hud-main-text {
+    text-align: center;
+}
+
+#progressBar {
+    width: 20rem;
+    height: 4rem;
+    border: 0.3rem solid #56a5eb;
+    margin-top: 1.5rem;
+}
+
+#progressBarFull {
+    height: 3.4rem;
+    background-color: #56a5eb;
+    width: 0%;
+}
